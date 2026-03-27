@@ -728,5 +728,5 @@ class Course{
     }
 }
 interface Stedy{
-    void study;
+    void study();
 }
